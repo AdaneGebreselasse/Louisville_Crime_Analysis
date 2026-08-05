@@ -1,4 +1,6 @@
 # Ignore data folders
 Geo_Data/
 Original_Data/
+Cleaned_Data/Original_Data/
 Cleaned_Data/
+louisville_crime.db
