@@ -1,0 +1,4 @@
+# Ignore data folders
+Geo_Data/
+Original_Data/
+Cleaned_Data/
