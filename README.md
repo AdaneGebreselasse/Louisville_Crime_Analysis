@@ -68,6 +68,7 @@ Median income from each louisville Zip code accessed from this site, https://api
 
 - Python
 - Pandas
+- Numpy
 - Matplotlib
 - Seaborn
 - GeoPandas
@@ -91,7 +92,12 @@ The following preprocessing steps were performed:
 - Aggregated crime counts by category, crime status,  and location
 
 ---
+## 📊 Database Relationship Diagram
 
+The diagram below shows how the tables in the Louisville Crime Analysis database are related.
+
+![Tables Relationship](Tables%20relationship.png)
+---
 # Analysis Performed
 
 ## Exploratory Data Analysis (EDA)
