@@ -152,15 +152,21 @@ In this analysis the following visualizations were used.
 
 # Key Insights and Findings
 
-![Crime numbers increased from 2004 to 2007. The highest number of crimes occurred in 2007, which was 82,538. Between 2008 and 2016 the crime count is rising and falling. Since 2017 crime count has been decreasing except for the little bump in 2021 and 2023 (67,972 and 68,828 respectively)](images/line_chart.png)
+Crime numbers increased from 2004 to 2007. The highest number of crimes occurred in 2007, which was 82,538. Between 2008 and 2016 the crime count is rising and falling. Since 2017 crime count has been decreasing except for the little bump in 2021 and 2023 (67,972 and 68,828 respectively)
 
-![The top four crime prevalent zip codes are 40214, 40203, 40219 and 40211 with crime count of 92122,89902, 88689,79054, respectively](images/crime_map.png)
+![Line chart)](images/line_chart.png)
 
-![Most of the crime fall into property crimes category followed by violent crime and other/Administrative crime](images/Crime_category.png)
+The top four crime prevalent zip codes are 40214, 40203, 40219 and 40211 with crime count of 92122,89902, 88689,79054, respectively
+![Crime count by zip codes (Map)](images/crime_map.png)
 
-![Median income and crime count have negative correlation](images/Correlation.png)
+Most of the crime fall into property crimes category followed by violent crime and other/Administrative crime
+![Crime count by crime category](images/Crime_category.png)
 
-![Most of the crime occurs around midnight (0:00), higher number of crime is also occurring between 4:00 (16:00) PM and 10:00 PM (22:00)](images/Crime_Occurrence_%20time.png)
+Median income and crime count are negatively correlated.
+![Median income and crime count correlation](images/Correlation.png)
+
+Most of the crime occurs around midnight (0:00), higher number of crime is also occurring between 4:00 (16:00) PM and 10:00 PM (22:00)
+![Most of the crime occurs around midnight (0:00)](images/Crime_Occurrence_time.png)
 --
 # Installation
 
