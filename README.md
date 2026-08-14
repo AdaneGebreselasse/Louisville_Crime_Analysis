@@ -59,7 +59,8 @@ The crime data includes the following fields:
 
 ZIP code boundary shapefiles were downloaded from (https://www2.census.gov/geo/tiger/TIGER2020/ZCTA5/tl_2020_us_zcta510.zip) and used to generate choropleth maps.
 
-Since both the zipped and unzipped geospatial files are big, they are excluded from this GitHub repo. Therefore, to produce a map that shows crime count by ZIP CODE one must run download_geodata.ipynb code first. Totally there are ten columns (ZCTA5CE10,GEOID10, CLASSFP10, MTFCC10, FUNCSTAT10, ALAND10, AWATER10, INTPTLAT10, INTPTLON10, geometry) in tl_2020_us_zcta510.shp file, but the key fields that are used in creating a map are ZCTA5CE10 (which renamed ZIP) and geometry (which has the latitude and longitude).  
+Since both the zipped and unzipped geospatial files are big, they are excluded from this GitHub repo. Therefore, to produce a map that shows crime count by ZIP CODE one must run download_geodata.ipynb code first. Totally there are ten columns (ZCTA5CE10, GEOID10, CLASSFP10, MTFCC10, FUNCSTAT10, ALAND10, AWATER10, INTPTLAT10, INTPTLON10, geometry) in tl_2020_us_zcta510.shp file, but the key fields that are used in creating a map are ZCTA5CE10 (which renamed ZIP) and geometry (which has the latitude and longitude).   
+
 ---
 
 ## Median Income
@@ -152,20 +153,20 @@ In this analysis the following visualizations were used.
 
 # Key Insights and Findings
 
-Crime numbers increased from 2004 to 2007. The highest number of crimes occurred in 2007, which was 82,538. Between 2008 and 2016 the crime count is rising and falling. Since 2017 crime count has been decreasing except for the little bump in 2021 and 2023 (67,972 and 68,828 respectively)
+Crime numbers increased from 2004 to 2007. The highest number of crimes occurred in 2007, which was 82,538. Between 2008 and 2016 the crime count is rising and falling. Since 2017 crime count has been decreasing except for the little bump in 2021 and 2023 (67,972 and 68,828 respectively).
 
 ![Line chart)](images/line_chart.png)
 
-The top four crime prevalent zip codes are 40214, 40203, 40219 and 40211 with crime count of 92122,89902, 88689,79054, respectively
+The top four crime prevalent zip codes are 40203, 40214,  40211 and 40219 with crime count of 121495, 113179, 106452, 104374, respectively.
 ![Crime count by zip codes (Map)](images/crime_map.png)
 
-Most of the crime fall into property crimes category followed by violent crime and other/Administrative crime
+Most of the crime fall into property crimes category followed by violent crime and other/Administrative crime.
 ![Crime count by crime category](images/Crime_category.png)
 
 Median income and crime count are negatively correlated.
 ![Median income and crime count correlation](images/Correlation.png)
 
-Most of the crime occurs around midnight (0:00), higher number of crime is also occurring between 4:00 (16:00) PM and 10:00 PM (22:00)
+In all days of the week, the highest number of crimes occurs around midnight (0:00), higher number of crimes is also occurring between 4:00 (16:00) PM and 10:00 PM (22:00). 
 ![Most of the crime occurs around midnight (0:00)](images/Crime_Occurrence_time.png)
 --
 # Installation
