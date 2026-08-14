@@ -57,9 +57,7 @@ The crime data includes the following fields:
 
 ## Geospatial Data
 
-ZIP code boundary shapefiles were downloaded from (https://www2.census.gov/geo/tiger/TIGER2020/ZCTA5/tl_2020_us_zcta510.zip) and used to generate choropleth maps.
-
-Since both the zipped and unzipped geospatial files are big, they are excluded from this GitHub repo. Therefore, to produce a map that shows crime count by ZIP CODE one must run download_geodata.ipynb code first. Totally there are ten columns (ZCTA5CE10, GEOID10, CLASSFP10, MTFCC10, FUNCSTAT10, ALAND10, AWATER10, INTPTLAT10, INTPTLON10, geometry) in tl_2020_us_zcta510.shp file, but the key fields that are used in creating a map are ZCTA5CE10 (which renamed ZIP) and geometry (which has the latitude and longitude).   
+ZIP code boundary shapefiles were downloaded from (https://www2.census.gov/geo/tiger/TIGER2020/ZCTA5/tl_2020_us_zcta510.zip) and used to generate choropleth maps. Since both the zipped and unzipped geospatial files are big, they are excluded from this GitHub repo. Therefore, to produce a map that shows crime count by ZIP CODE one must run download_geodata.ipynb code first. Totally there are ten columns (ZCTA5CE10, GEOID10, CLASSFP10, MTFCC10, FUNCSTAT10, ALAND10, AWATER10, INTPTLAT10, INTPTLON10, geometry) in tl_2020_us_zcta510.shp file, but the key fields that are used in creating a map are ZCTA5CE10 (which renamed ZIP) and geometry (which has the latitude and longitude).   
 
 ---
 
